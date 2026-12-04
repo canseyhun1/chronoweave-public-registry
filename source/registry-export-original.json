@@ -1,0 +1,56 @@
+{
+  "protocol": "ChronoWeave-Public-Timeline-Registry",
+  "protocol_version": "0.1",
+  "exported_at_utc": "2026-12-04T09:51:13.864Z",
+  "visibility": "exported-file; not yet a shared public registry",
+  "interpretation": "Historical positions are declarations unless independently supported. recorded_at_utc is the actual record creation time.",
+  "record_count": 2,
+  "records": [
+    {
+      "protocol": "ChronoWeave-Retroactive-Timeline-Insertion",
+      "protocol_version": "0.1",
+      "record_id": "CW-TL-0001",
+      "sequence": 1,
+      "historical_position": "2018-01-01T02:10:45.000Z",
+      "title": "Bitcoin ana ağında 501.974 numaralı blok",
+      "record_type": "historical-reference",
+      "description": "ChronoWeave Deney 001 kapsamında seçilen tarihsel Bitcoin bloğu. CW-EXP-0001 nesnesi bu bloğun kimliğine matematiksel olarak bağlanmıştır. Bu kayıt, tarihsel bloğu referans gösterir; CW-EXP-0001 nesnesinin 2018 yılında var olduğunu iddia etmez.",
+      "anchor": {
+        "type": "bitcoin-block",
+        "reference": "501974 | 00000000000000000047ef8d1fce31019a4deb386e72bc7a26a0f4ebf1ab4d38",
+        "uri": "https://blockstream.info/api/block/00000000000000000047ef8d1fce31019a4deb386e72bc7a26a0f4ebf1ab4d38"
+      },
+      "evidence_status": "historical-reference-not-object-existence-proof",
+      "evidence_note": "Deney 001 manifestosundan alınan referans. Blok verisi ve zaman damgası ayrıca bağımsız API üzerinden doğrulanmalıdır.",
+      "linked_experiment": "CW-EXP-0001",
+      "recorded_at_utc": "2026-12-04",
+      "recorded_at_precision": "date-only as stated in Experiment 001 manifest",
+      "insertion_mode": "historical-reference-entry",
+      "previous_record_hash": "CHRONOWEAVE-EXP002-GENESIS",
+      "record_hash": "01ac113d82108abb56fcc44f0c2b08d04b321fe22795b709361ee17818160a42"
+    },
+    {
+      "protocol": "ChronoWeave-Retroactive-Timeline-Insertion",
+      "protocol_version": "0.1",
+      "record_id": "CW-TL-0002",
+      "sequence": 2,
+      "historical_position": "2018-01-01T09:00:00.000Z",
+      "title": "CW-EXP-002-001 | İlk Geriye Dönük Dijital Varlık",
+      "record_type": "digital-object",
+      "description": "ChronoWeave Deney 002 kapsamında oluşturulan ilk geriye dönük dijital varlık kaydıdır.\n\nBu varlık, ortak dijital zaman çizgisinde 01.01.2018 tarihli bir konuma yerleştirilmektedir.\n\nGerçek oluşturulma ve kayıt tarihi 04.12.2026'dır.\n\nBu deney, bir dijital varlığın tarihsel konumunun gerçek kayıt zamanından bağımsız olarak tanımlanıp tanımlanamayacağını araştırmaktadır.\n\n2018 tarihi, varlığın o tarihte gerçekten mevcut olduğunun kanıtı değildir.",
+      "anchor": {
+        "type": "bitcoin-block",
+        "reference": "Bitcoin Block 501974  00000000000000000047ef8d1fce31019a4deb386e72bc7a26a0f4ebf1ab4d38",
+        "uri": null
+      },
+      "evidence_status": "reference-provided-not-independently-verified",
+      "evidence_note": "Bitcoin ana ağının 501974 numaralı bloğu tarihsel referans olarak kullanılmıştır. Blok tarihi bağımsız olarak kontrol edilebilir. Bu referans, yeni dijital varlığın 2018 yılında mevcut olduğunu kanıtlamaz. Varlık 04.12.2026 tarihinde oluşturulmuştur.",
+      "linked_experiment": null,
+      "recorded_at_utc": "2026-12-04T09:50:20.944Z",
+      "recorded_at_precision": "millisecond",
+      "insertion_mode": "retroactive-declared",
+      "previous_record_hash": "01ac113d82108abb56fcc44f0c2b08d04b321fe22795b709361ee17818160a42",
+      "record_hash": "bee829041803b48dcc6de3fd7e35c08bc7649de4e2b5cb4dc9d181a02d1c894b"
+    }
+  ]
+}

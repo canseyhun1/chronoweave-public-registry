@@ -1,0 +1,38 @@
+{
+  "protocol": "ChronoWeave-Historical-Anchor",
+  "protocol_version": "0.1",
+  "experiment_id": "CW-EXP-0001",
+  "object": {
+    "title": "İlk Tarihsel Çapa Nesnesi",
+    "payload": "Bu nesne, ChronoWeave araştırmasının ilk deney kaydıdır. Bitcoin ana ağındaki 501974 numaralı tarihsel bloğun kimliğine kriptografik olarak bağlanmıştır. Bu bağ, nesnenin 2018'de var olduğunu iddia etmez; yalnızca bugünkü nesnenin kimliğinin seçilen tarihsel blok referansına matematiksel olarak bağlı olduğunu gösterir."
+  },
+  "historical_anchor": {
+    "network": "bitcoin-mainnet",
+    "block_height": 501974,
+    "block_hash": "00000000000000000047ef8d1fce31019a4deb386e72bc7a26a0f4ebf1ab4d38",
+    "block_timestamp_utc": "2018-01-01T02:10:45Z",
+    "block_timestamp_unix": 1514772645,
+    "explorer_url": "https://www.blockchain.com/explorer/blocks/btc/00000000000000000047ef8d1fce31019a4deb386e72bc7a26a0f4ebf1ab4d38",
+    "independent_api_endpoint": "https://blockstream.info/api/block/00000000000000000047ef8d1fce31019a4deb386e72bc7a26a0f4ebf1ab4d38",
+    "height_lookup_endpoint": "https://blockstream.info/api/block-height/501974"
+  },
+  "binding": {
+    "algorithm": "SHA-256",
+    "canonical_preimage_format": "UTF-8; fixed field order; LF line endings; see verify_anchor.py",
+    "anchor_id": "23c066949b97b4b87d6bef437ba21c8c76e4be187a17b65869c804a8ed15999f"
+  },
+  "recording": {
+    "artifact_prepared_date": "2026-12-04",
+    "bitcoin_transaction_created_for_this_experiment": false,
+    "object_existed_at_historical_block_time": "not_claimed"
+  },
+  "interpretation": {
+    "what_this_proves": "The current object's anchor_id is reproducibly derived from the object fields and the selected historical Bitcoin block reference.",
+    "what_this_does_not_prove": [
+      "It does not prove that this object existed in 2018.",
+      "It does not insert data into the 2018 Bitcoin block.",
+      "It does not send information to the past.",
+      "It is not a Bitcoin on-chain transaction or an OpenTimestamps proof."
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+CHRONOWEAVE - EXPERIMENT 001
+Historical Anchor / OpenTimestamps proof archive
+
+Files
+- anchor_manifest.json: original document whose SHA-256 was timestamped
+- anchor_manifest.initial.ots: initial pending OpenTimestamps receipt
+- CHRONOWEAVE-EXP001-COMPLETE.ots: upgraded proof supplied after successful ots upgrade
+
+Local checks performed on the supplied completed .ots file
+- OpenTimestamps proof magic/header recognized
+- Embedded file digest: 8b5e58deaa698c37af91795dde7403c1b92e7084da0e78b5d9c87cca5e026c6a
+- SHA-256 of anchor_manifest.json: 8b5e58deaa698c37af91795dde7403c1b92e7084da0e78b5d9c87cca5e026c6a
+- Digest match: YES
+- Calendar references present: Finney, Bob, Alice
+- Completed proof file size: 3869 bytes
+- Completed proof file SHA-256: 46195065ce4737dca87e6525c99febaeb5376d2c771e03a7ba77a6541b4cf0d7
+
+The user's ots info output showed:
+- BitcoinBlockHeaderAttestation(978677)
+- Merkle root: 265ba8d89c5f8e59f5315052d90b845adfd7433d96afeb1296592085064dc812
+
+Public block explorer lookup returned block 978677 with the same Merkle root:
+- Block hash: 000000000000000000016d2779c608b2f8645cb13edf85db662850f6f685f26e
+- Block timestamp: 2026-12-04T00:00:44Z
+
+Interpretation and limits
+This supports that the exact bytes of anchor_manifest.json were committed no later than Bitcoin block 978677, subject to the correctness of the OpenTimestamps proof and the block-header source used for cross-checking.
+It does NOT prove that the manifest or the digital object existed in 2018, nor authorship, factual truth, or a retroactive event in the original internet.
+The cross-check against a public block explorer is not the same as independently validating Bitcoin consensus with a locally operated Bitcoin full node.
+
+Keep the manifest and completed .ots file together. The proof is meaningful for that exact manifest byte sequence.
