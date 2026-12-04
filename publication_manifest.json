@@ -1,0 +1,49 @@
+{
+  "project": "ChronoWeave",
+  "experiment": "003",
+  "name": "Public Registry Snapshot",
+  "protocol_version": "0.1",
+  "prepared_at_utc": "2026-12-04",
+  "publication_status": "prepared_for_publication",
+  "registry_file": "registry.json",
+  "registry_sha256": "c231bd2edc0d00e5c1ac3a903edcb3e060efef82c4a8c286b6d0cbd5271262a4",
+  "record_count": 2,
+  "latest_sequence": 2,
+  "source_exported_at_utc": "2026-12-04T09:51:13.864Z",
+  "source_export_file": "source/registry-export-original.json",
+  "note": "registry.json preserves the original record objects and record hashes; only the top-level visibility field was clarified for public-snapshot use.",
+  "proofs": [
+    {
+      "file": "evidence/CHRONOWEAVE-EXP001-COMPLETE.ots",
+      "sha256": "46195065ce4737dca87e6525c99febaeb5376d2c771e03a7ba77a6541b4cf0d7",
+      "meaning": "OpenTimestamps proof for the Experiment 001 manifest; not evidence that the object existed in 2018."
+    },
+    {
+      "file": "evidence/anchor_manifest.json",
+      "meaning": "The exact manifest whose SHA-256 was timestamped."
+    },
+    {
+      "file": "evidence/CHRONOWEAVE-EXP003-REGISTRY-COMPLETE.ots",
+      "sha256": "ea3d6f3c949fa989806b4fa2f0f22dd6e82ee6d2a88a0ddfca729fbf1ab4d5aa",
+      "meaning": "OpenTimestamps proof for the exact registry.json snapshot. The registry SHA-256 is c231bd2edc0d00e5c1ac3a903edcb3e060efef82c4a8c286b6d0cbd5271262a4. The user ran the OpenTimestamps client upgrade command and received \"Success! Timestamp complete\". Full independent verification against a local Bitcoin Core node has not yet been performed."
+    }
+  ],
+  "governance_status": {
+    "publicly_readable_after_deployment": true,
+    "multi_writer": false,
+    "independent_consensus": false,
+    "historical_positions_are_claims_unless_separately_evidenced": true,
+    "actual_recorded_times_are_preserved": true
+  },
+  "next_protocol_steps": [
+    "independently verify the registry timestamp against Bitcoin block headers using Bitcoin Core",
+    "publish this exact package on a public host",
+    "preserve every published snapshot",
+    "publish read-only mirrors",
+    "define independent validator and amendment governance before claiming consensus"
+  ],
+  "publication_package_revision": "0.2",
+  "registry_timestamp_status": "complete_attestation_reported_by_OpenTimestamps_client; independent_full_Bitcoin_Core_validation_not_yet_performed",
+  "timestamped_registry_file": "registry.json",
+  "timestamped_registry_sha256": "c231bd2edc0d00e5c1ac3a903edcb3e060efef82c4a8c286b6d0cbd5271262a4"
+}
